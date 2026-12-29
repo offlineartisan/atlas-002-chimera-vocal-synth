@@ -1,10 +1,16 @@
 # atlas-002-chimera-vocal-synth
 
-Physical vocal synthesizer (sing, speak, beatbox) with `crates/chimera-plugin/` VST3/CLAP/AU
+**Vowel sweep** · Sweep vowels across a physical vocal tract.
+
+![Atlas 002 Vowel sweep CLAP editor with Mouth, Rasp, Air and Depth controls](docs/screenshot.png)
+
+[More in Voices and winds](https://github.com/offlineartisan/gedk-atlas#voices-and-winds) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [jamesondh/chimera-vocal-synth](https://github.com/jamesondh/chimera-vocal-synth) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Physical vocal synthesizer (sing, speak, beatbox) with `crates/chimera-plugin/` VST3/CLAP/AU
 
 ## Download (Linux & macOS CLAP)
 
