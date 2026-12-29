@@ -1,6 +1,6 @@
 [package]
 name = "atlas-002-chimera-vocal-synth"
-version = "0.3.0"
+version = "0.4.0"
 edition = "2024"
 license = "MIT"
 description = "Physical vocal synthesizer (sing, speak, beatbox) with `crates/chimera-plugin/` VST3/CLAP/AU"

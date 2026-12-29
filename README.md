@@ -2,7 +2,7 @@
 
 **Vowel sweep** · Sweep vowels across a physical vocal tract.
 
-![Atlas 002 Vowel sweep CLAP editor with Mouth, Rasp, Air and Depth controls](docs/screenshot.png)
+![Atlas 002 Vowel sweep Arcade Phosphor CLAP editor with Mouth, Rasp, Air and Depth controls](docs/screenshot.png)
 
 [More in Voices and winds](https://github.com/offlineartisan/gedk-atlas#voices-and-winds) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
@@ -19,16 +19,20 @@ Prebuilt CLAP binaries are published on the [Releases](https://github.com/offlin
 - **Linux (`x86_64`)**: `atlas-002-chimera-vocal-synth-linux-x86_64.clap.tar.gz` — extract `atlas-002-chimera-vocal-synth.clap` to `~/.clap/`
 - **macOS (`arm64`)**: `atlas-002-chimera-vocal-synth-macos-arm64.clap.tar.gz` — extract `atlas-002-chimera-vocal-synth.clap` bundle to `~/Library/Audio/Plug-Ins/CLAP/`
 
+## Editor
+
+The **Arcade Phosphor** panel uses GEDK’s native controls. Drag vertically to adjust a macro, hold Shift for finer changes, scroll to step, or right-click to restore its default.
+
 ## Build from Source
 
-Requires Rust (edition 2024) and [GEDK](https://github.com/offlineartisan/gedk):
+Use Rust 1.95+ and the [Atlas build kit](https://github.com/offlineartisan/gedk-atlas/tree/6544bfecb5038a3be0ee7e4e5ea670ba800785c5/build-kit) for the matching GEDK controls, DSP and fonts. From this checkout, run
 
 ```bash
-ATLAS_DEVICE_ID=2 cargo build --release --no-default-features --features clap
+git clone --depth 1 https://github.com/offlineartisan/gedk-atlas.git ../gedk-atlas
+bash ../gedk-atlas/build-kit/build.sh .
 ```
 
-On Linux, copy `target/release/libatlas_002_chimera_vocal_synth.so` to `atlas-002-chimera-vocal-synth.clap`.
-On macOS, package `target/release/libatlas_002_chimera_vocal_synth.dylib` into `atlas-002-chimera-vocal-synth.clap/Contents/MacOS/atlas-002-chimera-vocal-synth`.
+The native CLAP file or Apple Silicon bundle is written to `dist/`. Mac builds are ad hoc signed.
 
 ## Built With
 
